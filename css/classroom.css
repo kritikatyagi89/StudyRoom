@@ -1,0 +1,150 @@
+/* =====================
+   MEETING HOME
+===================== */
+.meeting-home {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.meeting-home-top {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.meeting-home-icon {
+    font-size: 44px;
+    width: 76px;
+    height: 76px;
+    background: rgba(124, 58, 237, 0.12);
+    border: 1px solid rgba(124, 58, 237, 0.3);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.meeting-home-top h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #e2e2f0;
+}
+
+.meeting-home-sub {
+    font-size: 14px;
+    color: #6b6b9a;
+}
+
+.meeting-options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.meeting-option-card {
+    background: #1a1a2e;
+    border: 1px solid #2e2e4a;
+    border-radius: 16px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: border-color 0.2s;
+}
+
+.meeting-option-card:hover {
+    border-color: rgba(124, 58, 237, 0.4);
+}
+
+.meeting-option-card.moc-active {
+    border-color: rgba(52, 211, 153, 0.4);
+    background: rgba(52, 211, 153, 0.04);
+}
+
+.meeting-option-card.moc-disabled {
+    opacity: 0.55;
+}
+
+.moc-icon {
+    font-size: 28px;
+    width: 52px;
+    height: 52px;
+    background: rgba(124, 58, 237, 0.1);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.moc-body {
+    flex: 1;
+}
+
+.moc-body h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #e2e2f0;
+    margin-bottom: 4px;
+}
+
+.moc-body p {
+    font-size: 13px;
+    color: #6b6b9a;
+    line-height: 1.5;
+}
+
+.moc-body strong {
+    color: #a78bfa;
+}
+
+.moc-live-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #34d399;
+    border-radius: 50%;
+    margin-right: 6px;
+    animation: pulse-dot 1.5s infinite;
+}
+
+@keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.moc-btn {
+    padding: 9px 22px;
+    font-size: 13px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.moc-btn-disabled {
+    background: #2e2e4a !important;
+    color: #4a4a6a !important;
+    cursor: not-allowed;
+}
+
+.meet-back-btn {
+    align-self: flex-start;
+    background: transparent;
+    border: 1px solid #2e2e4a;
+    color: #6b6b9a;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.meet-back-btn:hover {
+    background: rgba(124, 58, 237, 0.1);
+    color: #a78bfa;
+}
